@@ -26,7 +26,7 @@ const products: Product[] = [
     id: 2,
     name: 'Смарт-часы',
     price: 12990,
-    image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop'
+    image: 'https://habrastorage.org/getpro/geektimes/post_images/b72/693/872/b72693872424879aebad8edd969bf32e.jpg'
   }
 ];
 
@@ -47,9 +47,9 @@ function Task1() {
               {/* TODO: rounded w-full h-40 object-cover */}
               <img src={product.image} alt={product.name} className="rounded w-auto h-auto object-cover"/>
               {/* TODO: text-lg font-bold mt-3 */}
-              <h3>{product.name}</h3>
+              <h3 className="text-lg font-bold mt-3">{product.name}</h3>
               {/* TODO: text-xl font-bold text-blue-600 mt-2 */}
-              <p>{product.price.toLocaleString('ru-RU')} ₽</p>
+              <p className="text-xl font-bold text-blue-600 mt-2">{product.price.toLocaleString('ru-RU')} ₽</p>
             </div>
           </div>
         ))}
