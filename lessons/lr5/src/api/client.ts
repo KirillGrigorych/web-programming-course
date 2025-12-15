@@ -1,4 +1,5 @@
-import axios, { AxiosRequestConfig } from 'axios';
+import axios from "axios";
+import type { AxiosRequestConfig } from "axios";
 
 const apiClient = axios.create({
   baseURL: (import.meta as unknown as {env: Record<string, any>} ).env?.VITE_API_URL || 'http://localhost:3000',
